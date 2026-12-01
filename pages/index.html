@@ -89,7 +89,7 @@
 <h2>What's in the box</h2>
 <ul class="muted" style="padding-left:20px">
 <li>EBII board with built-in under-glow LEDs in your color</li>
-<li>9 Gravity Boots (8 pedals plus the battery), with loop-side velcro attached</li>
+<li>9 Gravity Boots with loop-side velcro attached. Arrange your pedals and the battery however you like.</li>
 <li>8 Gravity Boot Tethers and 1 Battery Tether</li>
 <li>Rechargeable 9V 10,000mAh battery with USB cable and mesh pouch</li>
 <li>Built-in cross-board patch cable that links the top and bottom rows</li>
@@ -465,8 +465,9 @@ const gal=[['board-cutout.png','EBII loaded with pedals, front view',2],['board-
 const mi=document.getElementById('mi'),mimg=document.getElementById('mimg'),th=document.getElementById('thumbs');
 const tb=gal.map((g,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Show photo: '+g[1]);b.setAttribute('aria-pressed',i===0?'true':'false');b.innerHTML='<img src="assets/'+g[0]+'" alt="">';b.addEventListener('click',()=>{tb.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');mimg.src='assets/'+g[0];mimg.alt=g[1];mi.classList.toggle('dark',g[2]===1);mi.classList.toggle('stage',g[2]===2);});th.appendChild(b);return b;});
 const leds=[['Blue','#2f6bff',0],['Orange','#ff7a1a',10],['Green','#20c05a',10],['Red','#e5302a',10],['Yellow','#ffd21a',10],['Purple','#9b4dff',10],['White','#f4f6ff',10]];
+function ledPhoto(n){const f=n==='Blue'?'board-cutout.png':'led/cutout-'+n.toLowerCase()+'.png';gal[0][0]=f;mimg.src='assets/'+f;mimg.alt='EBII with '+n.toLowerCase()+' LEDs, front view';mi.classList.remove('dark');mi.classList.add('stage');tb.forEach((x,i)=>x.setAttribute('aria-pressed',i===0?'true':'false'));tb[0].querySelector('img').src='assets/'+f;}
 let led=0;const sw=document.getElementById('ledsw'),ll=document.getElementById('ledlabel');
-const sws=leds.map((l,i)=>{const b=document.createElement('button');b.type='button';b.className='sw';b.style.background=l[1];b.setAttribute('aria-label',l[0]+(l[2]?' +$'+l[2]:' included'));b.setAttribute('aria-pressed',i===0?'true':'false');b.addEventListener('click',()=>{sws.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');led=l[2];ll.textContent=l[0]+(l[2]?' · +$'+l[2]:' · included');calc();});sw.appendChild(b);return b;});
+const sws=leds.map((l,i)=>{const b=document.createElement('button');b.type='button';b.className='sw';b.style.background=l[1];b.setAttribute('aria-label',l[0]+(l[2]?' +$'+l[2]:' included'));b.setAttribute('aria-pressed',i===0?'true':'false');b.addEventListener('click',()=>{sws.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');led=l[2];ledPhoto(l[0]);ll.textContent=l[0]+(l[2]?' · +$'+l[2]:' · included');calc();});sw.appendChild(b);return b;});
 const adds=[...document.querySelectorAll('[data-add]')];adds.forEach(a=>a.addEventListener('change',calc));
 function calc(){let t=695+led;adds.forEach(a=>{if(a.checked)t+=+a.dataset.add;});document.getElementById('total').textContent='$'+t;document.getElementById('total2').textContent='$'+t;}
 document.getElementById('add').addEventListener('click',()=>{document.getElementById('addmsg').textContent='Added to cart (mockup only).';});
