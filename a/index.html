@@ -248,7 +248,7 @@ footer .tl{font-family:Michroma,sans-serif;color:#fff;font-size:15px}
 </div>
 </div>
 <div class="telemetry">
-<div><b data-count="4">4+ hrs</b><span>per charge, depending on your pedals</span></div>
+<div><b data-count="14">10 to 14 hrs</b><span>per charge, players tell us</span></div>
 <div><b>9 lbs</b><span>EBII with Gravity Boots</span></div>
 <div><b>0</b><span>power bricks required</span></div>
 <div><b data-count="3">3</b><span>U.S. patents, all granted in one year</span></div>
@@ -302,14 +302,14 @@ footer .tl{font-family:Michroma,sans-serif;color:#fff;font-size:15px}
 <div class="modes" role="group" aria-label="Power source"><button type="button" data-mode="battery" aria-pressed="true">DEEP SPACE · BATTERY</button><button type="button" data-mode="wall" aria-pressed="false">DOCKED · WALL</button></div>
 <div class="panel-b">
 <div class="mission"><span>MISSION CLOCK</span><span><span data-hrs>0</span> HRS</span></div>
-<input class="slider" type="range" min="0" max="6" step="1" value="0" data-hours aria-label="Hours played">
+<input class="slider" type="range" min="0" max="12" step="1" value="0" data-hours aria-label="Hours played">
 <p class="msg" data-msg aria-live="polite">Fully charged. Load in.</p>
-<p class="fine">Built to get you through at least a 4-hour gig. Most boards run 4 to 6 hours and some up to 10, depending on your pedals. <span class="conf">[Confirm]</span></p>
+<p class="fine">Players tell us they get 10 to 14 hours on one charge. Runtime depends on how much power your pedals draw.</p>
 <div class="proofs"><div><b>CARS</b>Run on batteries.</div><div><b>DELIVERY TRUCKS</b>Some drive themselves on batteries.</div><div><b>YOUR BOARD</b>Easy work by comparison.</div></div>
 </div>
 <div class="panel-w">
 <p class="msg">Docked. Plug in and play as long as you like.</p>
-<p class="fine" style="font-size:16px;color:#c6cfe3">Got clean, quiet power at home or in the studio? Plug into the Power Station. Studio owners run theirs this way to save their battery charge.</p>
+<p class="fine" style="font-size:16px;color:#c6cfe3">Got clean, quiet power at home or in the studio? Plug in the Power Station. Studio owners run theirs this way to save their battery charge.</p>
 <ul class="wlist"><li>9V DC wall adapter, 3A</li><li>Power ports on both sides of the board</li><li>Switch back to battery for the next gig</li></ul>
 </div>
 </div>
@@ -325,7 +325,7 @@ footer .tl{font-family:Michroma,sans-serif;color:#fff;font-size:15px}
 <p class="sec-sub">Every part of the system has a call sign and a job on the mission.</p>
 <div class="patches">
 <div class="patch"><div class="ring"><img src="assets/board-only.jpg" alt=""></div><h3>The board</h3><div class="plain">MAGNETIC PEDALBOARD</div><p>Powered steel rails and LED glow. Double row or single row.</p></div>
-<div class="patch"><div class="ring"><img src="assets/boots-fan.jpg" alt="" style="object-position:50% 80%"></div><h3>Gravity Boot</h3><div class="plain">9V MAGNETIC PEDAL TRAY</div><p>Holds one pedal and carries power to it from the rails. The power stays with each pedal, wherever you set it.</p></div>
+<div class="patch"><div class="ring"><img src="assets/boots-fan.jpg" alt="" style="object-position:50% 80%"></div><h3>Gravity Boot</h3><div class="plain">9V MAGNETIC PEDAL TRAY</div><p>Holds one pedal and carries power to it from the rails. The power goes with the pedal, wherever you set it.</p></div>
 <div class="patch"><div class="ring"><img src="assets/iso-boot.jpg" alt=""></div><h3>ISO Boot</h3><div class="plain">ISOLATED POWER TRAY</div><p>Isolates a noisy or digital pedal and sets its voltage. No extra power supply.</p></div>
 <div class="patch"><div class="ring"><img src="assets/patch-cables.jpg" alt="" style="object-position:50% 15%"></div><h3>Tethers</h3><div class="plain">PEDAL POWER CABLES</div><p>Short cables from each boot to its pedal, or to a floor pedal or a second board.</p></div>
 </div>
@@ -360,7 +360,7 @@ footer .tl{font-family:Michroma,sans-serif;color:#fff;font-size:15px}
 <div class="t">
 <span class="tag">FLAGSHIP · DOUBLE ROW</span>
 <div class="row"><h3>EBII System</h3><span class="price">$695</span></div>
-<p>Holds up to 11 pedals plus a battery. Comes with 9 Gravity Boots, tethers and a rechargeable battery.</p>
+<p>Comfortably holds 12 standard-size pedals with the battery off the board. Comes with 9 Gravity Boots, tethers and a rechargeable battery.</p>
 <a class="btn go" href="#">Build my EBII</a>
 </div>
 </article>
@@ -422,8 +422,8 @@ footer .tl{font-family:Michroma,sans-serif;color:#fff;font-size:15px}
 
 <aside class="promo" id="promo" aria-label="Current offer" hidden>
 <button class="x" id="px" aria-label="Close offer">×</button>
-<h4>Holiday launch deal</h4>
-<p>[Your current offer here.] Sales show up as a popup like this, so the homepage never needs a new banner.</p>
+<h4>Holiday sale · 25% off</h4>
+<p>25% off EARTHBOARD systems and accessories for the holidays. Sales show up as a popup like this, so the homepage never needs a new banner.</p>
 <a class="btn go" href="#vessels" style="min-height:44px;font-size:15px">Shop the sale</a>
 </aside>
 
@@ -467,9 +467,9 @@ document.getElementById('sign').addEventListener('submit',e=>{e.preventDefault()
   var range=root.querySelector('[data-hours]'), lvl=root.querySelectorAll('[data-level]'), pct=root.querySelectorAll('[data-pct]'),
       hrs=root.querySelectorAll('[data-hrs]'), msg=root.querySelector('[data-msg]'), modes=root.querySelectorAll('[data-mode]'),
       chips=root.querySelectorAll('[data-set]');
-  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[2,'First set done.'],[3,'Second set. Still going.'],[4,'Full gig done. That is what it is built for.'],[5,'Encore time.'],[6,'Time to charge, like your phone.']];
+  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[4,'One full gig in. Plenty left.'],[6,'A long wedding gig. Still going.'],[8,'Two gigs, no recharge.'],[10,'Encore time.'],[12,'Time to charge, like your phone.']];
   function set(h){
-    h=+h; var left=Math.max(0,Math.round(100-h/6*100));
+    h=+h; var left=Math.max(0,Math.round(100-h/12*100));
     root.style.setProperty('--lvl',left/100);
     lvl.forEach(function(e){e.style.setProperty('--lvl',left/100)});
     pct.forEach(function(e){e.textContent=left+'%'});

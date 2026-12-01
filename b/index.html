@@ -273,7 +273,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;
 <div class="knobs"><span class="knob"><i style="--r:150deg"></i>Weight</span><span class="knob"><i style="--r:-140deg"></i>Bricks</span><span class="knob"><i style="--r:150deg"></i>Room</span></div>
 <div class="ledrow"><span class="lamp"></span></div>
 <div class="pname">Iso-Lator</div>
-<p class="says">"What about my Strymon that runs on 12 volts?"</p>
+<p class="says">"What about my Eventide that runs on 12 volts?"</p>
 <p class="fix">The ISO Boot isolates one pedal right where it sits, at 9, 12, 15, 18 or 24 volts.</p>
 <div class="hint">Stomp to fix it</div>
 <button class="stomp" type="button" aria-pressed="false" aria-label="Show the Iso-Lator fix"></button>
@@ -338,16 +338,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;
 <div class="pdesc">
 <div class="battcopy">
 <div class="lab">BATTERY MODE</div>
-<h3>Built for a full gig.</h3>
+<h3>Built for the long night.</h3>
 <p>We trust batteries to drive cars and electric delivery trucks. Running a pedalboard is easy work.</p>
-<div class="fader"><label for="pf"><span>PLAY TIME</span><span><span data-hrs>0</span> HRS</span></label><input id="pf" type="range" min="0" max="6" step="1" value="0" data-hours></div>
+<div class="fader"><label for="pf"><span>PLAY TIME</span><span><span data-hrs>0</span> HRS</span></label><input id="pf" type="range" min="0" max="12" step="1" value="0" data-hours></div>
 <p class="pmsg" data-msg aria-live="polite">Fully charged. Load in.</p>
-<p class="fine">Built to get you through at least a 4-hour gig. Most boards run 4 to 6 hours and some up to 10, depending on your pedals. <span class="conf">[Confirm]</span></p>
+<p class="fine">Players tell us they get 10 to 14 hours on one charge. Runtime depends on how much power your pedals draw.</p>
 </div>
 <div class="wallcopy">
 <div class="lab">WALL MODE</div>
 <h3>Clean power? Plug in.</h3>
-<p>Got quiet power at home or in the studio? Plug into the Power Station and play all night. Studio owners run theirs this way to save their battery charge.</p>
+<p>Got quiet power at home or in the studio? Plug in the Power Station and play all night. Studio owners run theirs this way to save their battery charge.</p>
 <ul><li>9V DC wall adapter, 3A</li><li>Power ports on both sides of the board</li><li>Stomp back to battery for the next gig</li></ul>
 </div>
 </div>
@@ -381,7 +381,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;
 <div class="grill"><img src="assets/board-front-white.jpg" alt="EBII double-row board loaded with pedals, front view"></div>
 <div class="panel">
 <div class="top"><h3>EBII System</h3><span class="price">$695</span></div>
-<p>Double row. Holds up to 11 pedals plus a battery.</p>
+<p>Double row. Comfortably holds 12 standard-size pedals with the battery off the board.</p>
 <ul><li>9 Gravity Boots and tethers</li><li>Rechargeable 9V battery</li><li>Built-in cross-board patch cable</li></ul>
 <a class="btn go" href="#">Build my EBII</a>
 </div>
@@ -477,9 +477,9 @@ document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
   var range=root.querySelector('[data-hours]'), lvl=root.querySelectorAll('[data-level]'), pct=root.querySelectorAll('[data-pct]'),
       hrs=root.querySelectorAll('[data-hrs]'), msg=root.querySelector('[data-msg]'), modes=root.querySelectorAll('[data-mode]'),
       chips=root.querySelectorAll('[data-set]');
-  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[2,'First set done.'],[3,'Second set. Still going.'],[4,'Full gig done. That is what it is built for.'],[5,'Encore time.'],[6,'Time to charge, like your phone.']];
+  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[4,'One full gig in. Plenty left.'],[6,'A long wedding gig. Still going.'],[8,'Two gigs, no recharge.'],[10,'Encore time.'],[12,'Time to charge, like your phone.']];
   function set(h){
-    h=+h; var left=Math.max(0,Math.round(100-h/6*100));
+    h=+h; var left=Math.max(0,Math.round(100-h/12*100));
     root.style.setProperty('--lvl',left/100);
     lvl.forEach(function(e){e.style.setProperty('--lvl',left/100)});
     pct.forEach(function(e){e.textContent=left+'%'});
