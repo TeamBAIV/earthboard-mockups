@@ -248,7 +248,7 @@ footer .tl{font-family:Michroma,sans-serif;color:#fff;font-size:15px}
 </div>
 </div>
 <div class="telemetry">
-<div><b data-count="18">18 hrs</b><span>battery life, depending on your pedals</span></div>
+<div><b data-count="4">4+ hrs</b><span>per charge, depending on your pedals</span></div>
 <div><b>9 lbs</b><span>EBII with Gravity Boots</span></div>
 <div><b>0</b><span>power bricks required</span></div>
 <div><b data-count="3">3</b><span>U.S. patents, all granted in one year</span></div>
@@ -302,9 +302,9 @@ footer .tl{font-family:Michroma,sans-serif;color:#fff;font-size:15px}
 <div class="modes" role="group" aria-label="Power source"><button type="button" data-mode="battery" aria-pressed="true">DEEP SPACE · BATTERY</button><button type="button" data-mode="wall" aria-pressed="false">DOCKED · WALL</button></div>
 <div class="panel-b">
 <div class="mission"><span>MISSION CLOCK</span><span><span data-hrs>0</span> HRS</span></div>
-<input class="slider" type="range" min="0" max="18" step="1" value="0" data-hours aria-label="Hours played">
+<input class="slider" type="range" min="0" max="6" step="1" value="0" data-hours aria-label="Hours played">
 <p class="msg" data-msg aria-live="polite">Fully charged. Load in.</p>
-<p class="fine">Up to 18 hours on one charge. Runtime depends on your pedals.</p>
+<p class="fine">Built to get you through at least a 4-hour gig. Most boards run 4 to 6 hours and some up to 10, depending on your pedals. <span class="conf">[Confirm]</span></p>
 <div class="proofs"><div><b>CARS</b>Run on batteries.</div><div><b>DELIVERY TRUCKS</b>Some drive themselves on batteries.</div><div><b>YOUR BOARD</b>Easy work by comparison.</div></div>
 </div>
 <div class="panel-w">
@@ -467,9 +467,9 @@ document.getElementById('sign').addEventListener('submit',e=>{e.preventDefault()
   var range=root.querySelector('[data-hours]'), lvl=root.querySelectorAll('[data-level]'), pct=root.querySelectorAll('[data-pct]'),
       hrs=root.querySelectorAll('[data-hrs]'), msg=root.querySelector('[data-msg]'), modes=root.querySelectorAll('[data-mode]'),
       chips=root.querySelectorAll('[data-set]');
-  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[4,'One full gig in. Plenty left.'],[8,'Two gigs deep and still going.'],[12,'A whole weekend of shows.'],[16,'Encore time.'],[18,'Time to charge, like your phone.']];
+  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[2,'First set done.'],[3,'Second set. Still going.'],[4,'Full gig done. That is what it is built for.'],[5,'Encore time.'],[6,'Time to charge, like your phone.']];
   function set(h){
-    h=+h; var left=Math.max(0,Math.round(100-h/18*100));
+    h=+h; var left=Math.max(0,Math.round(100-h/6*100));
     root.style.setProperty('--lvl',left/100);
     lvl.forEach(function(e){e.style.setProperty('--lvl',left/100)});
     pct.forEach(function(e){e.textContent=left+'%'});

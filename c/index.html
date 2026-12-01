@@ -228,7 +228,7 @@ footer b{color:#fff;font-family:Anton,sans-serif;font-size:26px;font-weight:400;
 <p class="sub reveal">Mark plays in a cover band. This is how the board changed his Friday nights.</p>
 <div class="tl" id="tl">
 <div class="fill" id="fill"></div>
-<div class="stop reveal"><div class="time">5:30</div><span class="dot"></span><div><h3>Load in</h3><p>Grab the board and go. The battery charged overnight, just like your phone.</p><span class="chip">Up to 18 hours on one charge</span></div><img src="assets/board-battery.jpg" alt="Earthboard with battery pack" style="object-fit:contain;background:#fff"></div>
+<div class="stop reveal"><div class="time">5:30</div><span class="dot"></span><div><h3>Load in</h3><p>Grab the board and go. The battery charged overnight, just like your phone.</p><span class="chip">Built for a 4-hour gig and more</span></div><img src="assets/board-battery.jpg" alt="Earthboard with battery pack" style="object-fit:contain;background:#fff"></div>
 <div class="stop reveal"><div class="time">6:00</div><span class="dot"></span><div><h3>Set up in minutes</h3><p>No outlet hunting and no extension cords. If you do want AC, there are power ports on both sides.</p><span class="chip">Battery or AC</span></div><img src="assets/board-side.jpg" alt="Earthboard EBII loaded and glowing"></div>
 <div class="stop reveal"><div class="time">8:00</div><span class="dot"></span><div><h3>Set one</h3><p>Battery power keeps you off the venue's noisy outlets. Digital pedals sit on ISO Boots, isolated right at the pedal.</p><span class="chip">9 to 24 volts</span></div><img src="assets/boots-fan.jpg" alt="Gravity Boots and ISO Boots" style="object-position:50% 75%"></div>
 <div class="stop reveal"><div class="time">9:15</div><span class="dot"></span><div><h3>Set break swap</h3><p>Somebody requests a metal song. Roll off the overdrive, drop on the fuzz. It has power the moment it lands.</p><span class="chip">Swap in seconds</span></div><img src="assets/board-top.jpg" alt="Earthboard pedals seen from above" style="object-position:50% 78%"></div>
@@ -252,7 +252,7 @@ footer b{color:#fff;font-family:Anton,sans-serif;font-size:26px;font-weight:400;
 <section class="band power" id="power" data-pmode="battery">
 <div class="wrap">
 <h2 class="title reveal">Nervous about batteries?</h2>
-<p class="sub reveal">Pick your night and watch the battery. Spoiler: you'll run out of songs first.</p>
+<p class="sub reveal">Pick your night and watch the battery. A typical board is built to get through a full gig.</p>
 <div class="night">
 <div>
 <div class="batt" aria-hidden="true"><div class="body"><div class="juice"></div><div class="num" data-pct>100%</div><div class="plugged">Plugged in</div></div><div class="cap"></div></div>
@@ -260,11 +260,11 @@ footer b{color:#fff;font-family:Anton,sans-serif;font-size:26px;font-weight:400;
 </div>
 <div>
 <div class="gigs" role="group" aria-label="Choose your night">
-<button type="button" data-set="1">Open mic</button><button type="button" data-set="4">Cover gig</button><button type="button" data-set="6">Wedding</button><button type="button" data-set="12">Gig weekend</button><button type="button" data-set="18">Max</button>
+<button type="button" data-set="1">Open mic</button><button type="button" data-set="3">Bar set</button><button type="button" data-set="4">Cover gig</button><button type="button" data-set="5">Wedding</button><button type="button" data-set="6">Long night</button>
 </div>
-<input class="slide" type="range" min="0" max="18" step="1" value="0" data-hours aria-label="Hours played">
+<input class="slide" type="range" min="0" max="6" step="1" value="0" data-hours aria-label="Hours played">
 <p class="nmsg"><span data-hrs>0</span> hrs played · <span data-msg aria-live="polite">Fully charged. Load in.</span></p>
-<p class="fine">Up to 18 hours on one charge. Runtime depends on your pedals.</p>
+<p class="fine">Built to get you through at least a 4-hour gig. Most boards run 4 to 6 hours and some up to 10, depending on your pedals. <span class="conf">[Confirm]</span></p>
 <div class="studio"><button class="sw3" type="button" data-flip aria-pressed="false" aria-label="Studio mode, plug into wall power"></button><p><b>Studio mode.</b> Got clean, quiet power at home or in the studio? Plug into the Power Station and play as long as you want.</p></div>
 </div>
 </div>
@@ -368,9 +368,9 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
   var range=root.querySelector('[data-hours]'), lvl=root.querySelectorAll('[data-level]'), pct=root.querySelectorAll('[data-pct]'),
       hrs=root.querySelectorAll('[data-hrs]'), msg=root.querySelector('[data-msg]'), modes=root.querySelectorAll('[data-mode]'),
       chips=root.querySelectorAll('[data-set]');
-  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[4,'One full gig in. Plenty left.'],[8,'Two gigs deep and still going.'],[12,'A whole weekend of shows.'],[16,'Encore time.'],[18,'Time to charge, like your phone.']];
+  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[2,'First set done.'],[3,'Second set. Still going.'],[4,'Full gig done. That is what it is built for.'],[5,'Encore time.'],[6,'Time to charge, like your phone.']];
   function set(h){
-    h=+h; var left=Math.max(0,Math.round(100-h/18*100));
+    h=+h; var left=Math.max(0,Math.round(100-h/6*100));
     root.style.setProperty('--lvl',left/100);
     lvl.forEach(function(e){e.style.setProperty('--lvl',left/100)});
     pct.forEach(function(e){e.textContent=left+'%'});

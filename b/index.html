@@ -338,11 +338,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;
 <div class="pdesc">
 <div class="battcopy">
 <div class="lab">BATTERY MODE</div>
-<h3>Built for the long night.</h3>
+<h3>Built for a full gig.</h3>
 <p>We trust batteries to drive cars and electric delivery trucks. Running a pedalboard is easy work.</p>
-<div class="fader"><label for="pf"><span>PLAY TIME</span><span><span data-hrs>0</span> HRS</span></label><input id="pf" type="range" min="0" max="18" step="1" value="0" data-hours></div>
+<div class="fader"><label for="pf"><span>PLAY TIME</span><span><span data-hrs>0</span> HRS</span></label><input id="pf" type="range" min="0" max="6" step="1" value="0" data-hours></div>
 <p class="pmsg" data-msg aria-live="polite">Fully charged. Load in.</p>
-<p class="fine">Up to 18 hours on one charge. Runtime depends on your pedals.</p>
+<p class="fine">Built to get you through at least a 4-hour gig. Most boards run 4 to 6 hours and some up to 10, depending on your pedals. <span class="conf">[Confirm]</span></p>
 </div>
 <div class="wallcopy">
 <div class="lab">WALL MODE</div>
@@ -477,9 +477,9 @@ document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
   var range=root.querySelector('[data-hours]'), lvl=root.querySelectorAll('[data-level]'), pct=root.querySelectorAll('[data-pct]'),
       hrs=root.querySelectorAll('[data-hrs]'), msg=root.querySelector('[data-msg]'), modes=root.querySelectorAll('[data-mode]'),
       chips=root.querySelectorAll('[data-set]');
-  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[4,'One full gig in. Plenty left.'],[8,'Two gigs deep and still going.'],[12,'A whole weekend of shows.'],[16,'Encore time.'],[18,'Time to charge, like your phone.']];
+  var lines=[[0,'Fully charged. Load in.'],[1,'Soundcheck done. Barely a dent.'],[2,'First set done.'],[3,'Second set. Still going.'],[4,'Full gig done. That is what it is built for.'],[5,'Encore time.'],[6,'Time to charge, like your phone.']];
   function set(h){
-    h=+h; var left=Math.max(0,Math.round(100-h/18*100));
+    h=+h; var left=Math.max(0,Math.round(100-h/6*100));
     root.style.setProperty('--lvl',left/100);
     lvl.forEach(function(e){e.style.setProperty('--lvl',left/100)});
     pct.forEach(function(e){e.textContent=left+'%'});
