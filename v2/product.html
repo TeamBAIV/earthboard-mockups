@@ -395,8 +395,8 @@ footer .legal{font-size:12px;color:#7d828c;margin-top:6px}
 /* glow picker */
 #glow .gl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:center}
 #glow .shot{position:relative;padding:10px 0 40px}
-#glow .shot img{width:100%;display:block;position:relative;z-index:1;filter:drop-shadow(0 24px 30px rgba(0,0,0,.6));transition:opacity .25s}
-#glow .shot::after{content:"";position:absolute;left:4%;right:4%;bottom:6px;height:110px;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,var(--g,#2f6bff),transparent 70%);filter:blur(18px);opacity:.85;transition:background .3s}
+#glow .shot img{width:100%;display:block;position:relative;z-index:1;border-radius:22px;background:#fff;box-shadow:0 24px 50px rgba(0,0,0,.55);transition:opacity .25s}
+#glow .shot::after{content:"";position:absolute;left:4%;right:4%;bottom:-10px;height:110px;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,var(--g,#2f6bff),transparent 70%);filter:blur(18px);opacity:.85;transition:background .3s}
 #glow .swatches{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 #glow .sw{width:48px;height:48px;border-radius:50%;border:3px solid #2a2c33;cursor:pointer;box-shadow:0 0 0 0 transparent;transition:transform .15s,box-shadow .2s}
 #glow .sw[aria-pressed=true]{border-color:#fff;box-shadow:0 0 18px 2px var(--c)}
@@ -544,7 +544,7 @@ body.pdp{background:#f6f7f9;color:#14161b}
 .pdp .crumbs a{color:#6b7180;text-decoration:none}.pdp .crumbs a:hover{color:#2f6bff}
 .pdp .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:start;padding-bottom:40px}
 .pdp .gal .main{background:#fff;border:1px solid #e3e5ea;border-radius:20px;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;position:relative}
-.pdp .gal .main img{width:100%;height:100%;object-fit:contain;padding:18px;transition:opacity .25s}
+.pdp .gal .main img{width:100%;height:100%;object-fit:contain;padding:8px;transition:opacity .25s}
 .pdp .gal .main img.cover{object-fit:cover;padding:0}
 .pdp .gal .main::after{content:"";position:absolute;left:12%;right:12%;bottom:10%;height:60px;border-radius:50%;background:radial-gradient(ellipse,var(--g,#2f6bff),transparent 70%);filter:blur(16px);opacity:.35;pointer-events:none}
 .pdp .gal .main.photo::after{display:none}
@@ -694,11 +694,11 @@ body.pdp{background:#f6f7f9;color:#14161b}
 <div class="crumbs"><a href="index.html">Home</a> / <a href="#">Pedalboards</a> / EBII System</div>
 <div class="top">
 <div class="gal">
-<div class="main" id="pMain"><img id="pImg" src="assets/led/cutout-blue.webp" alt="EARTHBOARD EBII System loaded with pedals, front view with blue LEDs"></div>
+<div class="main" id="pMain"><img id="pImg" src="assets/led2/blue.webp" alt="EARTHBOARD EBII System loaded with pedals, front view with blue LEDs"></div>
 <div class="thumbs" id="pThumbs">
-<button type="button" aria-pressed="true" data-src="led" aria-label="Front view in your LED color"><img src="assets/led/cutout-blue.webp" alt=""></button>
-<button type="button" aria-pressed="false" data-src="assets/pdp/board-top.webp" aria-label="Top view"><img src="assets/pdp/board-top.webp" alt=""></button>
-<button type="button" aria-pressed="false" data-src="assets/pdp/board-side.webp" aria-label="Side view"><img src="assets/pdp/board-side.webp" alt=""></button>
+<button type="button" aria-pressed="true" data-src="led" aria-label="Front view in your LED color"><img src="assets/led2/blue.webp" alt=""></button>
+<button type="button" aria-pressed="false" data-src="assets/pdp/front-2025.webp" aria-label="Front view loaded with pedals"><img src="assets/pdp/front-2025.webp" alt=""></button>
+<button type="button" aria-pressed="false" data-src="assets/pdp/top-2025.webp" aria-label="Top view loaded with pedals"><img src="assets/pdp/top-2025.webp" alt=""></button>
 <button type="button" aria-pressed="false" data-src="assets/pdp/board-battery.webp" aria-label="Board with battery"><img src="assets/pdp/board-battery.webp" alt=""></button>
 <button type="button" aria-pressed="false" data-src="assets/pdp/violet-led.webp" aria-label="Board on stage with purple LEDs"><img src="assets/pdp/violet-led.webp" alt=""></button>
 </div>
@@ -876,16 +876,16 @@ d.querySelectorAll('[data-close]').forEach(x=>x.onclick=closeD);
 <script>document.getElementById('joinForm').addEventListener('submit',e=>{e.preventDefault();e.target.hidden=true;document.getElementById('joinOk').hidden=false;});</script>
 <script>
 {
-const L=[['Blue','#2f6bff','included'],['Orange','#ff7a1a','+$10'],['Green','#20d060','+$10'],['Red','#ff2a2a','+$10'],['Yellow','#ffd21a','+$10'],['Purple','#a64dff','+$10'],['White','#f4f6ff','+$10']];
+const L=[['Blue','#2f6bff','included'],['Orange','#ff7a1a','+$10'],['Green','#20d060','+$10'],['Red','#ff2a2a','+$10'],['Yellow','#ffd21a','+$10'],['Violet','#a64dff','+$10'],['White','#f4f6ff','+$10']];
 let led=0,base=695;
 const sw=document.getElementById('pSw'),img=document.getElementById('pImg'),main=document.getElementById('pMain'),lab=document.getElementById('pLed');
 const thumbs=[...document.querySelectorAll('#pThumbs button')];
-const ledSrc=()=>'assets/led/cutout-'+L[led][0].toLowerCase()+'.webp';
+const ledSrc=()=>'assets/led2/'+L[led][0].toLowerCase()+'.webp';
 function total(){let t=base+(led?10:0);document.querySelectorAll('.addon input:checked').forEach(c=>t+=+c.dataset.add);['pTotal','pTotal2','pTotal3'].forEach(i=>document.getElementById(i).textContent='$'+t);}
 function showThumb(b){thumbs.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));const s=b.dataset.src;
  if(s==='led'){img.src=ledSrc();img.className='';main.classList.remove('photo');}else{img.src=s;img.className='cover';main.classList.add('photo');}}
 thumbs.forEach(b=>b.onclick=()=>showThumb(b));
-L.forEach(l=>{const i=new Image();i.src='assets/led/cutout-'+l[0].toLowerCase()+'.webp';});
+L.forEach(l=>{const i=new Image();i.src='assets/led2/'+l[0].toLowerCase()+'.webp';});
 const bs=L.map((l,k)=>{const b=document.createElement('button');b.type='button';b.style.background=l[1];b.setAttribute('aria-label',l[0]+' LEDs, '+l[2]);b.setAttribute('aria-pressed',k?'false':'true');
  b.onclick=()=>{led=k;bs.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));lab.textContent=l[0]+' · '+l[2];main.style.setProperty('--g',l[1]);thumbs[0].querySelector('img').src=ledSrc();showThumb(thumbs[0]);img.alt='EARTHBOARD EBII pedalboard front view with '+l[0].toLowerCase()+' LEDs';total();};sw.appendChild(b);return b;});
 document.querySelectorAll('.addon input').forEach(c=>c.onchange=total);

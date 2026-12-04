@@ -395,8 +395,8 @@ footer .legal{font-size:12px;color:#7d828c;margin-top:6px}
 /* glow picker */
 #glow .gl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:center}
 #glow .shot{position:relative;padding:10px 0 40px}
-#glow .shot img{width:100%;display:block;position:relative;z-index:1;filter:drop-shadow(0 24px 30px rgba(0,0,0,.6));transition:opacity .25s}
-#glow .shot::after{content:"";position:absolute;left:4%;right:4%;bottom:6px;height:110px;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,var(--g,#2f6bff),transparent 70%);filter:blur(18px);opacity:.85;transition:background .3s}
+#glow .shot img{width:100%;display:block;position:relative;z-index:1;border-radius:22px;background:#fff;box-shadow:0 24px 50px rgba(0,0,0,.55);transition:opacity .25s}
+#glow .shot::after{content:"";position:absolute;left:4%;right:4%;bottom:-10px;height:110px;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,var(--g,#2f6bff),transparent 70%);filter:blur(18px);opacity:.85;transition:background .3s}
 #glow .swatches{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 #glow .sw{width:48px;height:48px;border-radius:50%;border:3px solid #2a2c33;cursor:pointer;box-shadow:0 0 0 0 transparent;transition:transform .15s,box-shadow .2s}
 #glow .sw[aria-pressed=true]{border-color:#fff;box-shadow:0 0 18px 2px var(--c)}
