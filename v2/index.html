@@ -395,8 +395,8 @@ footer .legal{font-size:12px;color:#7d828c;margin-top:6px}
 /* glow picker */
 #glow .gl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:center}
 #glow .shot{position:relative;padding:10px 0 40px}
-#glow .shot img{width:100%;display:block;position:relative;z-index:1;border-radius:22px;background:#fff;box-shadow:0 24px 50px rgba(0,0,0,.55);transition:opacity .25s}
-#glow .shot::after{content:"";position:absolute;left:4%;right:4%;bottom:-10px;height:110px;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,var(--g,#2f6bff),transparent 70%);filter:blur(18px);opacity:.85;transition:background .3s}
+#glow .shot img{width:100%;display:block;position:relative;z-index:1;filter:drop-shadow(0 24px 30px rgba(0,0,0,.6));transition:opacity .25s}
+#glow .shot::after{content:"";position:absolute;left:4%;right:4%;bottom:6px;height:110px;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,var(--g,#2f6bff),transparent 70%);filter:blur(18px);opacity:.85;transition:background .3s}
 #glow .swatches{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 #glow .sw{width:48px;height:48px;border-radius:50%;border:3px solid #2a2c33;cursor:pointer;box-shadow:0 0 0 0 transparent;transition:transform .15s,box-shadow .2s}
 #glow .sw[aria-pressed=true]{border-color:#fff;box-shadow:0 0 18px 2px var(--c)}
@@ -707,7 +707,7 @@ footer.ft .base a{color:#6f7480}
 <!-- SECTION 5: PICK YOUR COLOR (dark) -->
 <section class="sec" id="glow">
 <div class="wrap gl">
-<div class="shot"><img id="glowImg" src="assets/led2/blue.webp" alt="EARTHBOARD EBII front with blue LEDs"></div>
+<div class="shot"><img id="glowImg" src="assets/led/cutout-blue.webp" alt="EARTHBOARD EBII front with blue LEDs"></div>
 <div>
 <span class="jack"><i></i>YOUR GLOW</span>
 <h2 style="margin-top:14px">Pick your color.</h2>
@@ -863,11 +863,11 @@ set(0);
 </script>
 <script>
 {
-const L=[['Blue','#2f6bff','Signature color, included'],['Orange','#ff7a1a','+$10'],['Green','#20d060','+$10'],['Red','#ff2a2a','+$10'],['Yellow','#ffd21a','+$10'],['Violet','#a64dff','+$10'],['White','#f4f6ff','+$10']];
+const L=[['Blue','#2f6bff','Signature color, included'],['Orange','#ff7a1a','+$10'],['Green','#20d060','+$10'],['Red','#ff2a2a','+$10'],['Yellow','#ffd21a','+$10'],['Purple','#a64dff','+$10'],['White','#f4f6ff','+$10']];
 const box=document.getElementById('glowSw'),img=document.getElementById('glowImg'),nm=document.getElementById('glowName'),pr=document.getElementById('glowPrice'),shot=img.parentElement;
-L.forEach(l=>{const i=new Image();i.src='assets/led2/'+l[0].toLowerCase()+'.webp';});
+L.forEach(l=>{const i=new Image();i.src='assets/led/cutout-'+l[0].toLowerCase()+'.webp';});
 const bs=L.map((l,k)=>{const b=document.createElement('button');b.type='button';b.className='sw';b.style.background=l[1];b.style.setProperty('--c',l[1]);b.setAttribute('aria-label',l[0]+(k?' LEDs, add $10':' LEDs, included'));b.setAttribute('aria-pressed',k?'false':'true');
- b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');img.src='assets/led2/'+l[0].toLowerCase()+'.webp';img.alt='EARTHBOARD EBII front with '+l[0].toLowerCase()+' LEDs';nm.textContent=l[0];pr.textContent=l[2];shot.style.setProperty('--g',l[1]);};box.appendChild(b);return b;});
+ b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');img.src='assets/led/cutout-'+l[0].toLowerCase()+'.webp';img.alt='EARTHBOARD EBII front with '+l[0].toLowerCase()+' LEDs';nm.textContent=l[0];pr.textContent=l[2];shot.style.setProperty('--g',l[1]);};box.appendChild(b);return b;});
 }
 </script>
 <script>{const r=document.querySelector('#parts .row');document.querySelectorAll('#parts .swipe button').forEach(b=>b.addEventListener('click',()=>{const w=r.querySelector('.pc').offsetWidth+14;r.scrollBy({left:w*+b.dataset.d,behavior:'smooth'});}));}</script>
