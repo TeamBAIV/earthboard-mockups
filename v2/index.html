@@ -740,7 +740,7 @@ footer.ft .base a{color:#6f7480}
 <!-- SECTION 7: PICK YOUR BOARD (dark) -->
 <section class="sec" id="boards">
 <div class="wrap">
-<div class="sec-head"><div><h2>Pick your board.</h2><p class="sub">Each system is a starter kit. It comes with everything to get playing, plus room to grow. Just add your pedals and patch cables.</p></div><span class="jack"><i></i>THE BOARDS</span></div>
+<div class="sec-head"><div><h2>Pick your board.</h2><p class="sub">Each system is a starter kit. It comes with everything to get playing, plus room to grow, because if you've seen one pedalboard, you've seen one pedalboard. Just add your pedals and patch cables.</p></div><span class="jack"><i></i>THE BOARDS</span></div>
 <div class="boards">
 <article class="amp">
 <div class="grill" style="background:#000"><img src="assets/pdp/front-2025.webp" alt="EARTHBOARD EBII pedalboard loaded with pedals" loading="lazy" style="object-fit:cover"></div>
@@ -749,7 +749,7 @@ footer.ft .base a{color:#6f7480}
 <p>Double row. Comfortably holds 12 standard-size pedals with the battery off the board. We give you 9 Gravity Boots, so you have room to customize.</p>
 <div class="kit" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span class="room"></span><span class="room"></span><span class="room"></span></div>
 <div class="kitcap"><span><i></i>9 Gravity Boots included</span><span><i class="r"></i>3 spots to grow</span></div>
-<ul><li>9 Gravity Boots and tethers</li><li>Rechargeable battery with its tether</li><li>Built-in cross-board patch cable</li></ul>
+<ul><li>9 Gravity Boots and tethers</li><li>Standard rechargeable battery with its tether</li><li>Built-in cross-board patch cable</li></ul>
 <a class="btn go" href="product.html">Build my EBII</a>
 </div>
 </article>
@@ -757,7 +757,7 @@ footer.ft .base a{color:#6f7480}
 <div class="grill" style="background:#000"><img src="assets/boards/sr-glow.webp" alt="EARTHBOARD EBII-SR single-row board glowing blue" loading="lazy" style="object-fit:cover;object-position:50% 62%"></div>
 <div class="panel">
 <div class="top"><h3>EBII-SR System</h3><span class="price">$525</span></div>
-<p>Single row, 20 inches wide and 6 lbs. Small enough to carry to a lesson or a fly date.</p>
+<p>Single row. Comfortably holds 6 standard-size pedals, 20 inches wide and 6 lbs. Small enough to carry to a lesson or a fly date.</p>
 <div class="kit sr" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span class="room"></span></div>
 <div class="kitcap"><span><i></i>5 Gravity Boots included</span><span><i class="r"></i>1 spot to grow</span></div>
 <ul><li>5 Gravity Boots and tethers</li><li>Standard battery with its tether</li><li>Same magnets, same rails</li></ul>
@@ -900,9 +900,9 @@ new IntersectionObserver(es=>es.forEach(e=>{clearInterval(tm);if(e.isIntersectin
 const P=[
  {k:'Cover band',img:'assets/board-top.jpg',h:'The cover band',rec:'EBII System · $695',li:['Room for 12 standard-size pedals, one for every genre','Swap a pedal between sets for that one request','Battery power for bars with dirty noise or inconvenient outlets']},
  {k:'Worship team',img:'assets/violet-led.jpg',h:'The worship team',rec:'EBII System · $695',li:['Battery power, away from noisy church outlets','A clean stage with no cable mess','Great for portable churches and to leave the stage quickly']},
- {k:'Music student',img:'assets/boards/sr-glow.webp',h:'The music student',rec:'EBII-SR System · $525',li:['Small and light, 20 inches wide and 6 lbs','Battery powered, so any practice room works','Add a second board later with a LifeLine Tether']},
+ {k:'Music student',img:'assets/boards/sr-glow.webp',h:'The music student',rec:'EBII-SR System · $525',li:['Comfortably holds 6 standard-size pedals, 20 inches wide and 6 lbs','Battery powered, so any practice room works','Add a second board later with a LifeLine Tether']},
  {k:'Home studio',img:'assets/board-side.jpg',h:'The home studio',rec:'EBII System · $695',li:['Rearrange your sound in seconds','Plug in the Power Station for clean studio power and save your battery charge','Pick an LED color that matches your room']},
- {k:'Shopping for a gift',img:'assets/boards/board-front-white.webp',h:'The gift giver',rec:'Start with the EBII-SR · $525',li:['Parents, siblings and partners: it comes complete','They just add the pedals they already own','Holiday orders usually ship within 2 to 3 weeks']}];
+ {k:'Shopping for a gift',img:'assets/boards/board-front-white.webp',h:'The gift giver',rec:'Start with the EBII-SR · $525',li:['Parents, siblings and partners: it comes complete','They just add the pedals they already own','Orders usually ship within 2 to 3 weeks']}];
 const tabs=document.getElementById('whoTabs'),img=document.getElementById('whoImg'),tx=document.getElementById('whoText');
 P.forEach(p=>{const i=new Image();i.src=p.img;});
 const bs=P.map((p,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=p.k;b.onclick=()=>show(i);tabs.appendChild(b);return b;});
