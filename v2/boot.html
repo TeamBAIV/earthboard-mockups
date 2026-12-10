@@ -12,7 +12,7 @@
    PICTURE: a row of stompboxes, each one a real customer complaint; stomp it and the LED shows the fix
    COLOUR and TYPE: black tolex board, brushed steel rails, real pedal colours, blue LED glow; Bungee for pedal lettering, Permanent Marker for the setlist, Inter body
    LAYOUT: rails across full width, pedals in a wrapping grid, LED colour picker, taped setlist of reviews */
-:root{color-scheme:dark;--board:#121316;--board2:#18191d;--ink:#f3f4f7;--dim:#b3b8c4;--led:#2f6bff;--blue:#1177bd}
+:root{color-scheme:dark;--board:#121316;--board2:#18191d;--ink:#f3f4f7;--dim:#d2d6de;--led:#2f6bff;--blue:#1177bd}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--board);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:#9cc0ff}
@@ -268,7 +268,7 @@ footer .legal{font-size:12px;color:#7d828c;margin-top:6px}
 .col ul{list-style:none;margin:0;padding:0}
 .col li a{display:flex;justify-content:space-between;gap:8px;padding:6px 0;color:#d9dce3;text-decoration:none;font-size:15px}
 .col li a:hover{color:#fff}
-.col li a span{color:#9cc0ff;font-size:14px;font-weight:600;white-space:nowrap}
+.col li a span{color:#fff;font-size:15px;font-weight:700;white-space:nowrap}
 .col .all{display:inline-block;margin-top:8px;color:#8fb3ff;font-weight:600;font-size:14px;text-decoration:none}
 .promo{border-radius:16px;padding:22px;background:linear-gradient(150deg,#2f6bff,#1a3fb5);color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:220px}
 .promo b{font-family:Bungee,sans-serif;font-weight:400;font-size:26px;line-height:1.05}
@@ -341,7 +341,7 @@ footer .legal{font-size:12px;color:#7d828c;margin-top:6px}
 #how .step .t{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px}
 #how .num{font-family:Bungee,sans-serif;font-size:54px;line-height:1;color:#2f6bff;text-shadow:0 0 22px rgba(47,107,255,.55)}
 #how .step h3{font-family:Bungee,sans-serif;font-size:22px;color:#fff}
-#how .step p{margin:0;color:#c6cbd6}
+#how .step p{margin:0;color:#e1e4ea}
 #how .arrow{display:flex;justify-content:center;margin-top:30px}
 @media(max-width:860px){#how .count{grid-template-columns:minmax(0,1fr)}#how .step img{height:200px}}
 /* battery night (light) */
@@ -506,12 +506,12 @@ footer .legal{font-size:12px;color:#7d828c;margin-top:6px}
 #join .ig{color:#fff;font-weight:600}
 @media(max-width:860px){#join .jn{grid-template-columns:minmax(0,1fr)}}
 /* footer v2 */
-footer.ft{border-top:0;margin-top:0;background:#0c0d10;color:#9aa0ad;font-size:14.5px}
+footer.ft{border-top:0;margin-top:0;background:#0c0d10;color:#c3c8d2;font-size:14.5px}
 footer.ft .wrap{display:block;padding-top:56px;padding-bottom:28px}
 footer.ft .cols{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr));gap:28px}
 footer.ft h4{color:#fff;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:4px 0 12px;font-weight:700}
 footer.ft ul{list-style:none;margin:0;padding:0;line-height:2}
-footer.ft a{color:#9aa0ad;text-decoration:none}
+footer.ft a{color:#c3c8d2;text-decoration:none}
 footer.ft a:hover{color:#fff}
 footer.ft .brandrow{display:flex;align-items:center;gap:10px;color:#fff}
 footer.ft .brandrow i{width:40px;height:32px;background:#2f6bff;-webkit-mask:url(assets/eb-mark.png) center/contain no-repeat;mask:url(assets/eb-mark.png) center/contain no-repeat}
@@ -520,8 +520,8 @@ footer.ft .tagline{margin:12px 0 14px;color:#c9ccd3}
 footer.ft .soc{display:flex;gap:10px;margin-top:16px}
 footer.ft .soc a{width:40px;height:40px;border-radius:50%;border:1px solid #2c2e34;display:grid;place-items:center}
 footer.ft .soc a:hover{border-color:#2f6bff;color:#fff}
-footer.ft .base{border-top:1px solid #1f2126;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#6f7480}
-footer.ft .base a{color:#6f7480}
+footer.ft .base{border-top:1px solid #1f2126;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#a4aab6}
+footer.ft .base a{color:#a4aab6}
 @media(max-width:980px){footer.ft .cols{grid-template-columns:repeat(2,minmax(0,1fr))}footer.ft .cols>div:first-child{grid-column:1/-1}}
 
 /* section labels: always top left, above the headline */
@@ -688,7 +688,7 @@ body.pdp{background:#f6f7f9;color:#14161b}
 <button class="ic burger" type="button" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
-<div class="mega" id="mega"><div class="in2"><div class="col"><h4>Pedalboards</h4><a class="pic" href="product.html"><img src="assets/nav/board-front-white.jpg" alt="EARTHBOARD EBII pedalboard" loading="lazy"></a><ul><li><a href="product.html">EBII System<span>$695</span></a></li><li><a href="product.html#compare">EBII-SR System<span>$525</span></a></li><li><a href="index.html#boards">EBII Platform (board only)<span></span></a></li><li><a href="index.html#boards">EBII-SR Platform (board only)<span></span></a></li></ul><a class="all" href="index.html#boards">Shop all pedalboards →</a></div><div class="col"><h4>Magnetic Pedal Trays</h4><a class="pic" href="boot.html"><img src="assets/nav/boots-fan.jpg" alt="EARTHBOARD Gravity Boots" loading="lazy"></a><ul><li><a href="boot.html">Gravity Boot<span>$33</span></a></li><li><a href="boot.html#which-boot">ISO Boot<span>$39</span></a></li><li><a href="boot.html#which-boot">Balance Boot<span>$24</span></a></li></ul><a class="all" href="boot.html">Shop all magnetic pedal trays →</a></div><div class="col"><h4>Pedalboard Power</h4><a class="pic" href="product.html#power"><img src="assets/nav/board-battery.jpg" alt="EARTHBOARD pedalboard: battery on the board" loading="lazy"></a><ul><li><a href="product.html#power">Rechargeable battery<span></span></a></li><li><a href="product.html#power">XL battery upgrade<span>+$66</span></a></li><li><a href="product.html#power">Power Station AC Adapter<span>$28</span></a></li></ul><a class="all" href="product.html#power">Shop all pedalboard power →</a></div><div class="col"><h4>Cables and Tethers</h4><a class="pic" href="boot.html#rig"><img src="assets/nav/patch-cables.jpg" alt="EARTHBOARD pedalboard: flat patch cables" loading="lazy"></a><ul><li><a href="boot.html">Boot Tether<span>$14</span></a></li><li><a href="resources.html#f-power">LifeLine Tether<span></span></a></li><li><a href="resources.html#f-power">Battery Tether<span></span></a></li><li><a href="resources.html#f-pedals">Reverse Polarity Tether<span></span></a></li><li><a href="boot.html#rig">Flat patch cables<span></span></a></li></ul><a class="all" href="boot.html#rig">Shop all cables and tethers →</a><h4 style="margin-top:22px">Merch</h4><ul><li><a href="boot.html#rig">Cases and gig bags<span></span></a></li><li><a href="product.html#tee">EARTHBOARD T-shirts<span></span></a></li></ul></div><div class="promo"><div><b>Holiday sale<br>25% off</b><p>Systems and accessories.</p></div><a href="index.html#boards">Shop the sale</a> · <a href="guide.html">Review guide</a></div></div></div>
+<div class="mega" id="mega"><div class="in2"><div class="col"><h4>Pedalboards</h4><a class="pic" href="product.html"><img src="assets/nav/board-front-white.jpg" alt="EARTHBOARD EBII pedalboard" loading="lazy"></a><ul><li><a href="product.html">EBII System<span>$695</span></a></li><li><a href="product.html#compare">EBII-SR System<span>$525</span></a></li><li><a href="index.html#boards">EBII Platform (board only)<span>$228</span></a></li><li><a href="index.html#boards">EBII-SR Platform (board only)<span>$158</span></a></li></ul><a class="all" href="index.html#boards">Shop all pedalboards →</a></div><div class="col"><h4>Magnetic Pedal Trays</h4><a class="pic" href="boot.html"><img src="assets/nav/boots-fan.jpg" alt="EARTHBOARD Gravity Boots" loading="lazy"></a><ul><li><a href="boot.html">Gravity Boot<span>$33</span></a></li><li><a href="boot.html#which-boot">ISO Boot<span>$39</span></a></li><li><a href="boot.html#which-boot">Balance Boot<span>$24</span></a></li></ul><a class="all" href="boot.html">Shop all magnetic pedal trays →</a></div><div class="col"><h4>Pedalboard Power</h4><a class="pic" href="product.html#power"><img src="assets/nav/board-battery.jpg" alt="EARTHBOARD pedalboard: battery on the board" loading="lazy"></a><ul><li><a href="product.html#power">Rechargeable battery<span>$66</span></a></li><li><a href="product.html#power">XL battery<span>$94</span></a></li><li><a href="product.html#power">Power Station AC Adapter<span>$28</span></a></li></ul><a class="all" href="product.html#power">Shop all pedalboard power →</a></div><div class="col"><h4>Cables and Tethers</h4><a class="pic" href="boot.html#rig"><img src="assets/nav/patch-cables.jpg" alt="EARTHBOARD pedalboard: flat patch cables" loading="lazy"></a><ul><li><a href="boot.html">Boot Tether<span>$14</span></a></li><li><a href="resources.html#f-power">LifeLine Tether<span>$22</span></a></li><li><a href="resources.html#f-power">Battery Tether<span>$30</span></a></li><li><a href="resources.html#f-pedals">Reverse Polarity Tether<span>$18</span></a></li><li><a href="boot.html#rig">Flat patch cables<span>from $10</span></a></li></ul><a class="all" href="boot.html#rig">Shop all cables and tethers →</a><h4 style="margin-top:22px">Merch</h4><ul><li><a href="boot.html#rig">Cases and gig bags<span>from $143</span></a></li><li><a href="product.html#tee">EARTHBOARD T-shirts<span>$26</span></a></li></ul></div><div class="promo"><div><b>Holiday sale<br>25% off</b><p>Systems and accessories.</p></div><a href="index.html#boards">Shop the sale</a> · <a href="guide.html">Review guide</a></div></div></div>
 </header>
 <div class="drawer" id="drawer" aria-hidden="true">
 <div class="shade" data-close></div>
